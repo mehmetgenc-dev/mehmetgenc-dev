@@ -9,7 +9,7 @@
   <!-- TODO: kendi LinkedIn adresinle değiştir -->
   <a href="https://www.linkedin.com/in/mehmet-genç/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <!-- TODO: kendi e-posta adresinle değiştir -->
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:mehmet.mg.genc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
